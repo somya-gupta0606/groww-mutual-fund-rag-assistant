@@ -1,17 +1,16 @@
-
-Source_ID,Document_Name,Publisher,Publication_Date,Document_Type,Schemes_Covered,File_Path,Collection_Status
-SRC-001,All SBI MF Schemes Factsheet November 2026,SBI Mutual Fund,30 November 2026,Factsheet,"Large Cap; Flexicap; ELSS Tax Saver; Small Cap",knowledge_base/all-sbimf-schemes-factsheet-november-2026.pdf,Collected
-SRC-002,SBI Large Cap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Large Cap Fund,knowledge_base/sid---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf,Collected
-SRC-003,SBI Flexicap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Flexicap Fund,knowledge_base/sid---sbi-flexicap-fund.pdf,Collected
-SRC-004,SBI ELSS Tax Saver Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI ELSS Tax Saver Fund,knowledge_base/sid---sbi-elss-tax-saver-fund.pdf,Collected
-SRC-005,SBI Small Cap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Small Cap Fund,knowledge_base/sid---sbi-small-cap-fund.pdf,Collected
-SRC-006,SBI Large Cap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Large Cap Fund,knowledge_base/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf,Collected
-SRC-007,SBI Flexicap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Flexicap Fund,knowledge_base/kim---sbi-flexicap-fund.pdf,Collected
-SRC-008,SBI ELSS Tax Saver Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI ELSS Tax Saver Fund,knowledge_base/kim---sbi-elss-tax-saver-fund-(formerly-known-as-sbi-long-term-equity-fund).pdf,Collected
-SRC-009,SBI Small Cap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Small Cap Fund,knowledge_base/kim---sbi-small-cap-fund.pdf,Collected
-SRC-010,Net Asset Value (NAV) – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-net-asset-value-nav.pdf,Collected
-SRC-011,Expense Ratio – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-expense-ratio-guide.pdf,Collected
-SRC-012,Risk in Mutual Funds – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-risk-in-mutual-funds-guide.pdf,Collected
-SRC-013,Mutual Fund Scheme Categorisation – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-mutual-fund-scheme-categorisation.pdf,Collected
-SRC-014,SEBI Financial Education Booklet (English),SEBI,,Investor Education Booklet,Mutual Funds,knowledge_base/sebi-financial-education-booklet-english.pdf,Collected
-SRC-015,Circular on Product Labelling in Mutual Fund Schemes – Risk-o-meter,SEBI,05-Oct-2020,Regulatory Circular,Mutual Funds,knowledge_base/sebi-circular-product-labelling-riskometer-2020.pdf,Collected
+Source_ID,Document_Name,Publisher,Publication_Date,Document_Type,Schemes_Covered,File_Path,Collection_Status,Source_URL,Access_Date
+SRC-001,All SBI MF Schemes Factsheet November 2026,SBI Mutual Fund,30 November 2026,Factsheet,"Large Cap; Flexicap; ELSS Tax Saver; Small Cap",knowledge_base/all-sbimf-schemes-factsheet-november-2026.pdf,Collected,https://www.sbimf.com/factsheets,16-Dec-2026
+SRC-002,SBI Large Cap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Large Cap Fund,knowledge_base/sid---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-003,SBI Flexicap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Flexicap Fund,knowledge_base/sid---sbi-flexicap-fund.pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-004,SBI ELSS Tax Saver Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI ELSS Tax Saver Fund,knowledge_base/sid---sbi-elss-tax-saver-fund.pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-005,SBI Small Cap Fund Scheme Information Document,SBI Mutual Fund,,SID,SBI Small Cap Fund,knowledge_base/sid---sbi-small-cap-fund.pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-006,SBI Large Cap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Large Cap Fund,knowledge_base/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-007,SBI Flexicap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Flexicap Fund,knowledge_base/kim---sbi-flexicap-fund.pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-008,SBI ELSS Tax Saver Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI ELSS Tax Saver Fund,knowledge_base/kim---sbi-elss-tax-saver-fund-(formerly-known-as-sbi-long-term-equity-fund).pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-009,SBI Small Cap Fund Key Information Memorandum,SBI Mutual Fund,,KIM,SBI Small Cap Fund,knowledge_base/kim---sbi-small-cap-fund.pdf,Collected,https://www.sbimf.com/offer-document-sid-kim,16-Dec-2026
+SRC-010,Net Asset Value (NAV) – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-net-asset-value-nav.pdf,Collected,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=NetAssetValueNAV,16-Dec-2026
+SRC-011,Expense Ratio – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-expense-ratio-guide.pdf,Collected,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio,16-Dec-2026
+SRC-012,Risk in Mutual Funds – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-risk-in-mutual-funds-guide.pdf,Collected,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=riskInMutualFunds,16-Dec-2026
+SRC-013,Mutual Fund Scheme Categorisation – Investor Guide,AMFI,,Investor Education Guide,Mutual Funds,knowledge_base/amfi-mutual-fund-scheme-categorisation.pdf,Collected,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes,16-Dec-2026
+SRC-014,SEBI Financial Education Booklet (English),SEBI,,Investor Education Booklet,Mutual Funds,knowledge_base/sebi-financial-education-booklet-english.pdf,Collected,https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf,16-Dec-2026
+SRC-015,Circular on Product Labelling in Mutual Fund Schemes – Risk-o-meter,SEBI,05-Oct-2020,Regulatory Circular,Mutual Funds,knowledge_base/sebi-circular-product-labelling-riskometer-2020.pdf,Collected,https://www.sebi.gov.in/legal/circulars/oct-2020/circular-on-product-labeling-in-mutual-fund-schemes-risk-o-meter_47796.html,16-Dec-2026
